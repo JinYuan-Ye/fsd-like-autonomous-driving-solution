@@ -1,13 +1,13 @@
 # FSD-CARLA BEV APF Prototype
 
-这是一个按“类 FSD 自动驾驶原型系统”实际验证路线整理的可复用项目，目标是在 CARLA 中接入双路视觉流，完成：
+这是一个“类 FSD 自动驾驶原型系统”实际验证项目，目标是在 CARLA 中接入双路视觉流，完成：
 
 1. 基于 MiDaS 深度估计的 BEV 占用栅格生成与投影。
 2. 基于 ConvLSTM 接口和光流/时序 fallback 的运动状态预测。
 3. 基于人工势场法 APF 的实时避障轨迹规划。
 4. 面向 CARLA PythonAPI 的同步仿真运行适配。
 
-当前仓库不会内置 CARLA、MiDaS 权重或 ConvLSTM 权重。核心算法可以做轻量测试；真实仿真时再安装对应依赖并启动 CARLA 服务。
+**注意**！:真实仿真时需要安装对应依赖并启动 CARLA 服务。
 
 ## Repository Layout
 
