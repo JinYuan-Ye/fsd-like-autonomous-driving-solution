@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsd-carla-bev-apf"
+version = "0.1.0"
+description = "CARLA-adapted prototype for MiDaS BEV occupancy, temporal motion prediction, and APF obstacle avoidance."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+vision = ["numpy>=1.24", "opencv-python>=4.8", "Pillow>=10"]
+midas = ["torch>=2.0", "torchvision>=0.15", "timm>=0.9"]
+carla = ["carla"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

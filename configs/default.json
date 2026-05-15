@@ -1,0 +1,41 @@
+{
+  "carla": {
+    "host": "127.0.0.1",
+    "port": 2000,
+    "timeout": 5.0,
+    "fixed_delta_seconds": 0.05,
+    "max_ticks": 200,
+    "carla_root": "../../carla"
+  },
+  "bev": {
+    "width": 120,
+    "height": 120,
+    "resolution": 0.5,
+    "origin_x": 0.0,
+    "origin_y": -30.0,
+    "max_depth": 60.0,
+    "sample_stride": 8
+  },
+  "prediction": {
+    "history": 10,
+    "dt": 0.05,
+    "convlstm_checkpoint": null
+  },
+  "planning": {
+    "local_goal_x": 35.0,
+    "local_goal_y": 0.0,
+    "attractive_gain": 1.2,
+    "repulsive_gain": 18.0,
+    "influence_radius": 8.0,
+    "step_size": 0.8,
+    "max_steps": 90
+  },
+  "control": {
+    "lookahead": 4.0,
+    "target_speed_mps": 5.0
+  },
+  "depth": {
+    "backend": "midas",
+    "midas_model": "DPT_Hybrid"
+  }
+}
